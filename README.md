@@ -143,12 +143,22 @@ Reported metrics include:
 If you find this work useful, please cite:
 
 ```bibtex
-@inproceedings{Shangcognos2026,
-  title={{COGNOS}: Universal Enhancement for Time Series Anomaly Detection via Constrained Gaussian-Noise Optimization and Smoothing},
-  author={Shang, Wenlong and Tian, Shihao and Wan, Xutong and Chang, Peng},
-  booktitle={International Conference on Machine Learning (ICML)},
-  year={2026}
+@InProceedings{pmlr-v306-shang26e,
+  title = 	 {{COGNOS}: Universal Enhancement for Time Series Anomaly Detection via Constrained {G}aussian-Noise Optimization and Smoothing},
+  author =       {Shang, Wenlong and Tian, Shihao and Wan, Xutong and Chang, Peng},
+  booktitle = 	 {Proceedings of the 43rd International Conference on Machine Learning},
+  pages = 	 {110002--110027},
+  year = 	 {2026},
+  editor = 	 {Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto},
+  volume = 	 {306},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {06--11 Jul},
+  publisher =    {PMLR},
+  pdf = 	 {https://raw.githubusercontent.com/mlresearch/v306/main/assets/shang26e/shang26e.pdf},
+  url = 	 {https://proceedings.mlr.press/v306/shang26e.html},
+  abstract = 	 {Reconstruction-based methods are a dominant paradigm in time series anomaly detection (TSAD), however, their near-universal reliance on Mean Squared Error (MSE) loss results in statistically flawed reconstruction residuals. This fundamental weakness leads to noisy, unstable anomaly scores, hindering reliable detection. To address this, we propose Constrained Gaussian-Noise Optimization and Smoothing (COGNOS), a universal, model-agnostic enhancement framework that tackles this issue at its source. COGNOS introduces a novel Gaussian-White Noise Regularization strategy during training, which directly constrains the model’s output residuals to conform to a Gaussian white noise distribution. This engineered statistical property creates the ideal precondition for our second contribution: Adaptive Residual Kalman Smoother that provably operates as a statistically robust estimator to denoise the raw anomaly scores. Extensive experiments on multiple benchmarks demonstrate that COGNOS consistently enhances the performance of state-of-the-art backbones significantly, validating the efficacy of coupling statistical regularization with adaptive filtering.}
 }
+
 ```
 
 ## Acknowledgement
